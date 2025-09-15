@@ -13,7 +13,7 @@ def processar_arquivo_txt(arquivo_entrada, arquivo_saida):
         df = pd.read_csv(arquivo_entrada, header=None, names=['linha_completa'])
 
         # Cria novas colunas aplicando a lógica de slicing
-        df['agencia'] = df['linha_completa'].str[1:7].str.strip()
+        df['agencia'] = df['linha_completa'].str[1:8].str.strip()
         #df['Conta'] = df['linha_completa'].str[5:15].str.strip()
         #df['DV'] = df['linha_completa'].str[15:16].str.strip()
         df['vencimento'] = (df['linha_completa'].str[21:29].str.strip())
